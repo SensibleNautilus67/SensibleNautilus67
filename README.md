@@ -1,16 +1,20 @@
-## Hi there 👋
+# Howdy, I'm SensibleNautilus67 💻
 
-<!--
-**SensibleNautilus67/SensibleNautilus67** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer who is into notebooks and dogs
 
-Here are some ideas to get you started:
+I'm a database engineer. Code and coffee.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages
+
+- Conversational Hebrew
+
+## Away from the keyboard
+
+- Enjoys traveling and indie music
+- Always up for a good book recommendation
+
+## Tech I use
+
+- JavaScript & Node.js, Python & PyTorch, Python & FastAPI, Go, Julia, Java & Kotlin, JavaScript & React
+
+_Cheers!_
